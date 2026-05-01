@@ -1,0 +1,11 @@
+# Backend
+shop/vendor/
+shop/.env
+shop/node_modules/
+shop/storage/*.key
+shop/public/storage
+
+# Frontend
+nexwear-frontend/node_modules/
+nexwear-frontend/dist/
+nexwear-frontend/.env
